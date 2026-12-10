@@ -1,4 +1,4 @@
-    targets = (target_k, target_p, target_l)
+targets = (target_k, target_p, target_l)
     with st.spinner("Algoritma Genetika sedang mencari kombinasi menu terbaik..."):
         chromosome, fitness, actual, error, unique_count, history = run_genetic_algorithm(
             targets,
